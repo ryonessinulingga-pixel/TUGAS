@@ -1,0 +1,12 @@
+{
+    "configurations": [
+    
+    ]
+}tugas4_useeffect/
+├── public/
+│   ├── users.json   ← isi dengan data JSON kamu
+│   ├── index.html
+├── src/
+│   ├── App.jsx
+│   ├── index.js
+├── package.json
